@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Pages xmlns="http://chameleon.ibs-qa.ru/schema/web-elements">
+    <Page name="Страница регистрации">
+        <TextInput name="firstname" locator="//input[@name='firstname']" isLoaded="true"/>
+        <TextInput name="lastname" locator="//input[@name='lastname']" isLoaded="true"/>
+        <TextInput name="email" locator="//input[@name='email']" isLoaded="true"/>
+        <TextInput name="password" locator="//input[@name='password']" isLoaded="true"/>
+        <CheckBox name="newsletter" locator="//input[@id='input-newsletter']" isLoaded="true"/>
+        <CheckBox name="PrivacyPolicy" locator="//input[@name='agree']" isLoaded="true"/>
+        <Button name="nextbutton" locator="//button[@class='btn btn-primary']&quot;" isLoaded="true"/>
+    </Page>
+</Pages>
